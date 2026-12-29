@@ -1,0 +1,4 @@
+tab 031ec12c miibase8   # TaskGetMiracle: frame of one player
+tab 031ec134 miibase8
+tab 031df994 suffix8   # loadModelConfigBody: outfit file endings
+tab 031df9a0 suffix8

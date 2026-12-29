@@ -1,0 +1,110 @@
+# Mii Fashion Plaza: eight players in lists and loops
+call 0202439c - area8          # work area with a part in front
+call 02024540 - area8
+op 02024ee4 398c0008 398cee00  # player works at P-0x1200
+op 02024348 91090828 9109fe40  # turn order at P-0x1c0
+op 020246a0 806c0828 806cfe40
+imm 02002900 28 50   # player list
+imm 0202dbb4 28 50   # player list
+imm 0202dc08 14 28   # player list
+imm 0202dc0c 10 20   # player list
+imm 0202dc40 10 24   # player list
+imm 0202dce0 4 8   # player list
+imm 0202dce4 14 28   # player list
+imm 0202dd60 14 28   # player list
+imm 0202ddcc 14 28   # player list
+imm 0202e74c 10 24   # player list
+imm 0202712c 128 148   # dice for everybody
+imm 0200e374 128 148   # dice for everybody
+imm 0200e39c 34 128   # dice for everybody
+imm 0200e3a4 10 20   # dice for everybody
+imm 0200e3e8 4 8   # dice for everybody
+imm 0200e3f4 34 128   # dice for everybody
+imm 0200dd88 34 128   # dice for everybody
+imm 0200dfb4 30 124   # dice for everybody
+imm 0200e26c 30 124   # dice for everybody
+imm 0203ba00 64 84   # score plates
+imm 0203ba28 50 64   # score plates
+imm 0203ba30 10 20   # score plates
+imm 0203ba5c 4c 60   # score plates
+imm 020411f4 50 64   # score plates
+imm 020412b4 4c 60   # score plates
+imm 0204135c 4c 60   # score plates
+imm 020413c8 4 8   # score plates
+imm 020413d4 50 64   # score plates
+imm 020414a4 4c 60   # score plates
+imm 020414f0 50 64   # score plates
+imm 02041560 4c 60   # score plates
+imm 0203936c 2a40 2a60   # GamePad map
+imm 02039370 4 8   # GamePad map
+imm 02039564 2a44 2a64   # GamePad map
+imm 02039ae8 2a40 2a60   # GamePad map
+imm 02039aec 4 8   # GamePad map
+imm 02049b00 2a40 2a60   # GamePad map
+imm 0204a260 2a44 2a64   # GamePad map
+imm 0204a268 4 8   # GamePad map
+imm 02039820 2a64 2a84   # GamePad map
+imm 02039ea4 2a64 2a84   # GamePad map
+imm 0203c2fc 64 84   # score plates
+op 0203f870 56ec103a 56ec173a  # table of four: player window
+op 0202d504 540a103a 540a173a  # table of four: curtain
+op 02040f2c 5408103a 5408173a  # table of four: clothes change
+op 02049550 558b103a 558b173a  # table of four: map mark
+op 020395e8 5528103a 5528173a  # table of four: GamePad map
+op 02039604 540a103a 540a173a  # table of four: GamePad map
+op 0203b854 5787103a 5787173a  # table of four: score plate
+op 02046200 554a103a 554a173a  # table of four: cursor
+call 0200abb0 80890594 id3_4_9
+call 02020aac 80030594 id3_0_3
+call 02022828 83430594 id3_26_3
+call 020230f4 83a30594 id3_29_3
+call 0204791c 83430594 rivalPanel
+call 02025630 808c0594 photoRow
+call 0200eb58 - offNum
+call 02044640 - offNum
+call 02043fd8 - offNum
+call 02046054 - offNum
+call 02046088 - offNum
+call 0204175c - offNum
+call 020418f8 - offNum
+call 0204197c - offNum
+call 0200eb94 - offPlayer
+call 0200ebbc - offPlayer
+call 02044690 - offPlayer
+call 020446a4 - offPlayer
+call 02044798 - offPlayer
+call 020447b4 - offPlayer
+call 02046070 - offPlayer
+call 02041788 - offPlayer
+call 0203bc58 - four
+call 02047394 - four
+call 02047218 - four
+call 020472dc - four
+call 020135f8 - four
+call 02013638 - four
+call 020377e4 - four
+call 02037fe8 - four
+call 02026e40 - four
+call 02047414 - rivalPlayer
+call 020453f8 - pageNum
+call 02045498 - pageNum
+call 02049774 - pageNum
+call 02049798 - pageNum
+call 020497f8 - pageNum
+call 02049850 - pageNum
+call 0204987c - pageNum
+call 020498c0 - pageNum
+call 02049904 - pageNum
+call 0204995c - pageNum
+call 02049384 - pageNum
+call 0204541c - pagePlayer
+call 0204546c - pagePlayer
+call 020494a8 - pagePlayer
+call 02013614 - repPlayer
+call 02025554 - bestPlayer
+call 02025584 - bestPlayer
+call 020255a4 - bestPlayer
+call 020377fc - bestPlayer
+call 02038004 - bestPlayer
+call 0203951c - wait3
+call 02017cd4 - prizePlace

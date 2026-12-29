@@ -1,0 +1,143 @@
+imm 020005d4 54 94   # PlayerMan allocation
+imm 02000764 17c 25c   # StatusMan allocation
+imm 02021b7c e2c 1900   # async_Callenge3Event__Q2_6npg02711BuilderMegaFv
+imm 02026820 e2c 1900   # async_UFOEvent__Q2_6npg02711BuilderMegaFv
+imm 02026850 e2c 1900   # async_UFOEvent__Q2_6npg02711BuilderMegaFv
+imm 02026da0 8c b60   # getCurrentPlayerID
+imm 02026db0 a0 b80   # getPlayerMassNo
+imm 02026df0 a0 b80   # setPlayerMass
+imm 02026e34 b4 ba0   # setPlayerDiceCount
+imm 02026e78 b4 ba0   # getPlayerDiceCount
+imm 02026ec8 88 b5c   # getPlayerTrun
+imm 02026f8c 88 b5c   # setMiniGameAfterPlayerOrder
+imm 02027c60 1704 2500   # Load: larger work area
+imm 0202a29c e40 1920   # async_StartTurn__Q2_6npg02711BuilderMegaFv
+imm 0202a8a0 1704 2500   # Save: larger work area
+imm 0202b5a0 e2c 1900   # async_Order__Q2_6npg02711BuilderMegaFv
+imm 0202d1c4 e40 1920   # async_FreeMoveEvent__Q2_6npg02711BuilderMegaFv
+imm 0202d2ec e40 1920   # async_FreeMoveEvent__Q2_6npg02711BuilderMegaFv
+imm 0202d430 e40 1920   # async_FreeMoveEvent__Q2_6npg02711BuilderMegaFv
+imm 0202e528 e28 18fc   # async_PlayerTurn__Q2_6npg02711BuilderMegaFv
+imm 0202f530 e40 1920   # async_Main__Q2_6npg02711BuilderMegaFv
+imm 0202f58c e40 1920   # async_Main__Q2_6npg02711BuilderMegaFv
+imm 0202f604 e40 1920   # async_Main__Q2_6npg02711BuilderMegaFv
+imm 0202f60c e40 1920   # async_Main__Q2_6npg02711BuilderMegaFv
+imm 0202f934 f90 1960   # async_Main__Q2_6npg02711BuilderMegaFv
+imm 0202f940 e3c 191c   # async_Main__Q2_6npg02711BuilderMegaFv
+imm 0202f980 f90 1960   # async_Main__Q2_6npg02711BuilderMegaFv
+imm 020309b0 f90 1960   # async_Result__Q2_6npg02711BuilderMegaFv
+imm 020309bc e3c 191c   # async_Result__Q2_6npg02711BuilderMegaFv
+imm 020309fc f90 1960   # async_Result__Q2_6npg02711BuilderMegaFv
+imm 02030a44 e00 17d0   # Result: chart, player loop starts one row early
+imm 02030fb8 e2c 1900   # async_PlayerCenterSpace__Q2_6npg02711BuilderMegaFv
+imm 02031d10 e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031d38 e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031d8c e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031d94 e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031dac e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031de4 e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031dec e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031e04 e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031e48 e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02031e50 e40 1920   # setDebug__Q2_6npg02711BuilderMegaFQ3_6npg02711BuilderMega9De
+imm 02032174 e40 1920   # async_CameraDebug__Q2_6npg02711BuilderMegaFv
+imm 0203220c e40 1920   # async_CameraDebug__Q2_6npg02711BuilderMegaFv
+imm 02032384 e40 1920   # async_CameraDebug__Q2_6npg02711BuilderMegaFv
+imm 02032708 e40 1920   # async_DiceDebug__Q2_6npg02711BuilderMegaFv
+imm 0203277c e40 1920   # async_DiceDebug__Q2_6npg02711BuilderMegaFv
+imm 02032c9c e40 1920   # async_Debug__Q2_6npg02711BuilderMegaFv
+imm 02032df0 e40 1920   # async_Debug__Q2_6npg02711BuilderMegaFv
+imm 02032ee4 e40 1920   # async_Debug__Q2_6npg02711BuilderMegaFv
+imm 02039e5c e2c 1900   # async_PlayerMoveUFO__Q2_6npg02711BuilderMegaFv
+imm 0203c768 e28 18fc   # async_MrBillyEvent__Q2_6npg02711BuilderMegaFv
+imm 0203c7d4 e2c 1900   # async_MrBillyEvent__Q2_6npg02711BuilderMegaFv
+imm 0203c8a0 e2c 1900   # async_MrBillyEvent__Q2_6npg02711BuilderMegaFv
+imm 0203d220 e40 1920   # async_MrBillyEvent__Q2_6npg02711BuilderMegaFv
+imm 0203d27c e40 1920   # async_MrBillyEvent__Q2_6npg02711BuilderMegaFv
+imm 0203d2fc e40 1920   # async_MrBillyEvent__Q2_6npg02711BuilderMegaFv
+imm 0203d304 e40 1920   # async_MrBillyEvent__Q2_6npg02711BuilderMegaFv
+imm 0203e0ac ffff fffe   # 1vs1 event: ranks per heat
+imm 0203e35c e2c 1900   # async_1vs1GameEvent__Q2_6npg02711BuilderMegaFv
+imm 0203e3d8 e2c 1900   # async_1vs1GameEvent__Q2_6npg02711BuilderMegaFv
+imm 0203e928 e40 1920   # async_1vs1GameEvent__Q2_6npg02711BuilderMegaFv
+imm 0203e984 e40 1920   # async_1vs1GameEvent__Q2_6npg02711BuilderMegaFv
+imm 0203ea04 e40 1920   # async_1vs1GameEvent__Q2_6npg02711BuilderMegaFv
+imm 0203ea0c e40 1920   # async_1vs1GameEvent__Q2_6npg02711BuilderMegaFv
+imm 0203fa5c e2c 1900   # async_1vs3GameEvent__Q2_6npg02711BuilderMegaFv
+imm 020402e0 e2c 1900   # async_1vs3GameEvent__Q2_6npg02711BuilderMegaFv
+imm 02040338 e2c 1900   # async_1vs3GameEvent__Q2_6npg02711BuilderMegaFv
+imm 020409e4 e40 1920   # async_1vs3GameEvent__Q2_6npg02711BuilderMegaFv
+imm 02040a40 e40 1920   # async_1vs3GameEvent__Q2_6npg02711BuilderMegaFv
+imm 02040aac e40 1920   # async_1vs3GameEvent__Q2_6npg02711BuilderMegaFv
+imm 02040ab4 e40 1920   # async_1vs3GameEvent__Q2_6npg02711BuilderMegaFv
+imm 020447e8 e40 1920   # setMassNotCurrentPlayerMotion__Q2_6npg02711BuilderMegaFiT1bT
+imm 0204487c e40 1920   # setMassNotCurrentPlayerIdleMotion__Q2_6npg02711BuilderMegaFi
+imm 02044de0 e28 18fc   # setCurrentPlayerDispBack__Q2_6npg02711BuilderMegaFv
+imm 02045bf0 e28 18fc   # setAllPlayerMassPosition__Q2_6npg02711BuilderMegaFv
+imm 02045d34 e28 18fc   # setCurrentPlayerDispOnly__Q2_6npg02711BuilderMegaFv
+imm 02045de4 e28 18fc   # setAllPlayerDispOn__Q2_6npg02711BuilderMegaFv
+imm 02045e6c e28 18fc   # setAllPlayerDispOff__Q2_6npg02711BuilderMegaFv
+imm 0204cfd0 54 94   # PlayerMan allocation
+imm 0204d028 2c 74   # PlayerMan arrays
+imm 0204d02c 5 8   # PlayerMan arrays
+imm 0204d034 28 70   # PlayerMan arrays
+imm 0204d304 2c 74   # PlayerMan arrays
+imm 0204d30c 5 8   # PlayerMan arrays
+imm 0204d384 2c 74   # PlayerMan arrays
+imm 0204d39c 18 54   # PlayerMan arrays
+imm 0204d3a8 2c 74   # PlayerMan arrays
+imm 0204d6cc ffb0 ffa0   # setPlayerInfo: room for 8 ranks on the stack
+imm 0204d6d4 38 48   # setPlayerInfo: room for 8 ranks on the stack
+imm 0204d6e8 54 64   # setPlayerInfo: room for 8 ranks on the stack
+imm 0204d7cc 18 54   # PlayerMan arrays
+imm 0204d980 2c 74   # PlayerMan arrays
+imm 0204d9ac 38 48   # setPlayerInfo: room for 8 ranks on the stack
+imm 0204d9b0 54 64   # setPlayerInfo: room for 8 ranks on the stack
+imm 0204d9b8 50 60   # setPlayerInfo: room for 8 ranks on the stack
+imm 0204f78c c8 17c   # StatusMan arrays
+imm 0204f794 5 8   # StatusMan arrays
+imm 0204f798 c4 178   # StatusMan arrays
+imm 0204f7d8 c8 188   # StatusMan arrays
+imm 0204f934 5 8   # StatusMan arrays
+imm 0204f93c 158 238   # StatusMan arrays
+imm 0204f944 15c 23c   # StatusMan arrays
+imm 0204fb80 5 8   # StatusMan arrays
+imm 0204fb88 15c 23c   # StatusMan arrays
+imm 0204fbec c8 17c   # StatusMan arrays
+imm 0204fbf4 5 8   # StatusMan arrays
+imm 020500cc 8c b60   # StatusMan reads turn order
+imm 02050bf0 158 238   # StatusMan arrays
+imm 02050c50 158 238   # StatusMan arrays
+imm 02050cd8 15c 23c   # StatusMan arrays
+imm 02050ce4 8c b60   # StatusMan reads turn order
+imm 02050fd0 c4 178   # StatusMan arrays
+imm 02050fd4 c8 188   # StatusMan arrays
+imm 02051040 c4 178   # StatusMan arrays
+imm 02051044 d0 190   # StatusMan arrays
+imm 020510e8 c4 178   # StatusMan arrays
+imm 02051168 c8 17c   # StatusMan arrays
+imm 02051178 8c b60   # StatusMan reads turn order
+imm 020511c0 e0 1a0   # StatusMan arrays
+imm 020550d4 18fc 25e0   # BuilderMega allocation
+tab 02044a14 mass_offset   # setPlayerMassPosition
+tab 02044a1c mass_offset   # setPlayerMassPosition
+tab 0204f7c0 mark_texture   # StatusMan route map markers
+tab 0204f7c8 mark_texture   # StatusMan route map markers
+tab 02051318 ufo_frame_b   # setUfoTelop
+tab 02051320 ufo_frame_b   # setUfoTelop
+tab 02051334 ufo_frame_b   # setUfoTelop
+tab 02051344 ufo_frame   # setUfoTelop
+tab 0205134c ufo_frame   # setUfoTelop
+call 0202ede0 813d0e24 place_r9   # dice per place
+call 0202eab0 837d0e24 place_r27   # "you are in Nth place" message
+tab 0202e54c order_label
+tab 0202e554 order_label
+tab 0203c804 last_label
+tab 0203c808 last_label
+tab 0203c95c move_label
+tab 0203c960 move_label
+op 0203f644 4082002c 4180002c   # 1 vs rivals: "exactly four" -> four or more
+op 0203fa8c 40820070 41800070   # 1 vs rivals: "exactly four" -> four or more
+op 02040310 408200bc 418000bc   # 1 vs rivals: "exactly four" -> four or more
+op 02040770 4082008c 4180008c   # 1 vs rivals: "exactly four" -> four or more
+imm 02005418 103a 173a   # startScreenDice: colour of player 5-8 = 1-4

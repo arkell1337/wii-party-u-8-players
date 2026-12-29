@@ -1,0 +1,10 @@
+# patched game files and packages hold game code: never commit them
+/build/
+/dist/
+*.rpx
+*.rpl
+*.bin
+*.app
+*.jar
+__pycache__/
+.venv/

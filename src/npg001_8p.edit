@@ -1,0 +1,83 @@
+# GamePad Island: eight players in lists and loops
+call 02066f5c - area8          # work area with a part in front
+call 0206710c - area8
+op 02067810 398c0008 398cefc0  # player works at P-0x1040
+op 020677f0 806c0768 806cfe60  # turn order at P-0x1a0
+imm 020762c8 30 50   # player list
+imm 0200035c 30 50   # player list
+imm 0207631c 14 30   # player list
+imm 02076320 14 20   # player list
+imm 02076378 10 2c   # player list
+imm 02076474 14 30   # player list
+imm 0207646c 5 8   # player list
+imm 020764f0 14 30   # player list
+imm 02077510 10 2c   # player list
+imm 0204d9a8 c4 104   # effects
+imm 0200025c c4 104   # effects
+imm 0204da1c 14 40   # effects
+imm 0204da20 50 c4   # effects
+imm 0204d3b4 50 c4   # effects
+imm 0204d440 64 e4   # effects
+imm 0204d594 64 e4   # effects
+imm 0204d598 50 c4   # effects
+imm 0204df60 50 c4   # effects
+imm 0204e268 64 e4   # effects
+imm 0204d3a0 5 8   # effects
+imm 0204d42c 5 8   # effects
+imm 0204d59c 5 8   # effects
+imm 0207d7e0 54 64   # names over the heads
+imm 0207e654 54 64   # names over the heads
+imm 0207d810 10 20   # names over the heads
+imm 02081594 4 8   # names over the heads
+imm 02081664 4 8   # names over the heads
+imm 020816f0 4 8   # names over the heads
+imm 020817d8 4 8   # names over the heads
+imm 0207e1b4 5c 7c   # small map
+imm 0207e704 5c 7c   # small map
+imm 0207e1dc 44 5c   # small map
+imm 0207e1e0 10 20   # small map
+imm 0207fa18 44 5c   # small map
+imm 02082b10 44 5c   # small map
+imm 02082c20 44 5c   # small map
+imm 0207e154 40 58   # small map
+imm 02082cf0 40 58   # small map
+imm 0207e150 4 8   # small map
+imm 0207e244 4 8   # small map
+imm 02082c14 4 8   # small map
+imm 02082cf8 4 8   # small map
+call 0207e32c - miniMark
+imm 02068f7c 40 60   # motions
+imm 020664fc 40 60   # motions
+imm 02068cb0 28 3c   # motions
+imm 02068cb4 4 8   # motions
+imm 02068d44 28 3c   # motions
+imm 02080fac 5 8   # turn plate: nobody
+call 02005d70 - num4
+call 02005db0 - num4
+call 02005eb0 - num4
+call 02005ffc - num4
+call 02058334 - num4
+call 02062cec - num4
+call 0207c890 - num4
+call 020826a4 - num4
+call 020793a0 - num4
+call 020881a8 - num4
+call 02088554 - num4
+call 020881e4 - scenePlayer
+call 02088578 - scenePlayer
+call 02009394 - getNo3
+call 0201c648 - getNo3
+call 02022f24 - getNo3
+call 02027a80 - getNo3
+call 0202dcb8 - getNo3
+call 020366e8 - getNo3
+call 02037710 - getNo3
+call 0204b824 - getNo3
+call 0204b9c0 - getNo3
+call 0204ba64 - getNo3
+call 020500d0 - getNo3
+call 02075ce0 - suitName   # golden and normal explorer suit
+call 02075d38 - suitName
+call 02075d00 - getNo3
+call 020793c0 - bestPlayer
+call 020793d0 - bestWork

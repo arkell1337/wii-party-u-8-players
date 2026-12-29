@@ -1,0 +1,87 @@
+# The Balldozer: larger work area and scene, eight players in the loops, own tables
+imm 02012144 d9c 1140   # work area
+imm 02012eb0 80 da0   # score
+imm 02015b60 80 da0   # score
+imm 02015c08 80 da0   # score
+imm 020163e4 80 da0   # score
+imm 0201762c 80 da0   # score
+imm 020179fc 80 da0   # score
+imm 020186f4 80 da0   # score
+imm 0201870c 80 da0   # score
+imm 02018728 80 da0   # score
+imm 02018748 80 da0   # score
+imm 02017644 be0 db0   # balls in
+imm 020181f0 be0 db0   # balls in
+imm 02018214 be0 db0   # balls in
+imm 02016400 be4 db8   # balls in per round
+imm 02017650 be4 db8   # balls in per round
+imm 02018230 be4 db8   # balls in per round
+imm 02016408 d88 de0   # jackpots
+imm 02017660 d88 de0   # jackpots
+imm 02018430 d88 de0   # jackpots
+imm 02016444 bf8 e10   # kinds of the balls in
+imm 02016460 bf8 e10   # kinds of the balls in
+imm 0201820c bf8 e10   # kinds of the balls in
+imm 02000014 3d0 490   # scene size
+imm 0201203c 3d0 490   # scene size
+imm 02012210 3d0 490   # scene size
+imm 02018890 3d0 490   # scene size
+imm 02010c60 24c 3d0   # order, score pop-up
+imm 02014648 24c 3d0   # order
+imm 020148a0 24c 3d0   # order
+imm 02014980 24c 3d0   # order
+imm 02014a18 24c 3d0   # order
+imm 02014a94 24c 3d0   # order
+imm 02014bbc 24c 3d0   # order
+imm 02014da8 24c 3d0   # order
+imm 02014e3c 24c 3d0   # order
+imm 0201519c 24c 3d0   # order
+imm 0201581c 24c 3d0   # order
+imm 02016834 24c 3d0   # order
+imm 02016968 24c 3d0   # order
+imm 02017094 24c 3d0   # order
+imm 02017534 24c 3d0   # order
+imm 0201808c 24c 3d0   # order
+imm 02018418 24c 3d0   # order
+imm 020186f0 24c 3d0   # order
+imm 020187a8 24c 3d0   # order
+imm 02014564 248 3cc   # order, pointer one early
+imm 020146d4 248 3cc   # order, pointer one early
+imm 02012440 37c 3f0   # name plates
+imm 020148bc 37c 3f0   # name plates
+imm 0201498c 37c 3f0   # name plates
+imm 02014a24 37c 3f0   # name plates
+imm 020179d0 37c 3f0   # name plates
+imm 02012114 378 3ec   # name plates, pointer one early
+imm 020179c0 2d0 408
+imm 02017014 2f0 448
+imm 0201211c 4 8   # players
+imm 02012448 4 8   # players
+imm 0200b148 4 8   # players
+imm 0200b200 4 8   # players
+op 0200b264 40800018 60000000   # getPlayer: the limit is checked in the hook
+imm 0200b2a8 4 8   # players
+imm 0200b344 4 8   # players
+imm 02018504 4 8   # players
+imm 02013a38 4 8   # players
+imm 02017614 4 8   # players
+imm 02014688 5 9   # nobody marked in the order strip
+op 020179d8 87590004 7ffafb78   # panel number = player number
+tab 02014d7c ball_tab
+tab 02014d84 ball_tab
+tab 02015834 ball_tab
+tab 02015840 ball_tab
+tab 0201753c ball_tab
+tab 02017544 ball_tab
+tab 0201759c ball_tab
+tab 020175a4 ball_tab
+tab 02014b8c count_tab
+tab 02014b94 count_tab
+tab 02014720 order_end
+tab 02014724 order_end
+tab 02014264 start_end
+tab 02014268 start_end
+tab 02015cd0 wincam_tab
+tab 02015cd8 wincam_tab
+tab 02015e84 win_tab
+tab 02015e8c win_tab
